@@ -1,4 +1,12 @@
-# Welcome to the FrostWyrm Archives
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/FrostWyrm-Archives/Branding/main/Logo/WordMarks/wordmark-archives.png"
+    alt="FrostWyrm Archives"
+    width="600"
+  />
+</p>
+
+# Welcome to the Archives
 
 FrostWyrm Archives is a development initiative focused on the creation of fun and useful tools under a **Free and Open Source (FOSS)** methodology. We firmly believe that the development of FOSS projects both within and beyond the software space is better for the initiative, better for the consumer, and better for the projects.
 
